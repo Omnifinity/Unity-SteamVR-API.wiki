@@ -8,13 +8,10 @@ If you have any questions dont hesitate to shoot an email or file a support tick
 ## How does the Omnideck treadmill work?
 When the user is walking on the motorised treadmill they are always being pushed back toward the center. The treadmill responds dynamically to the user and adapts its speed accordingly.
 
-## Is this a huge WASD-emulator?
-No. The Omnideck 
-
 ## Why is the user being pushed back to the middle when they stop? It looks so weird...
-This is to allow for the user to take her next step. While the users body is being pushed back the in-game position of the character as experienced inside the headset is not pushed back at all. They are statically fixed at the same location.
+This is to allow for the user to take her next step. While the users body is being pushed back, the in-game position of the character - as experienced inside the headset - is not pushed back at all, it is static. 
 
 ## How does character movement work in the game?
-Our algorithms send character movement data to the API telling 
+Our algorithms communicate data via our API to the game. The character movement is based on an analogue movement vector (Unit: [m/s]) that maps 1-to-1 with the physical movement of the user. The Omnideck is not a WASD emulator.
 
-/Peter
+Peter
