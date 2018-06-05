@@ -2,7 +2,9 @@ Welcome to the official API for the Omnideck 360 degree motorized treadmill.
 
 ## Game examples
 Here are two games with native support for the Omnideck:
+
 [Take and Hold](https://www.youtube.com/watch?v=snLVa7wukbg&index=1&list=PLMEz7LrfYFSPfKBHn1ZTNLmZnKRwwaUZD)
+
 [Blast Doors](https://www.youtube.com/watch?v=XIW2PaadEDk&index=2&list=PLMEz7LrfYFSPfKBHn1ZTNLmZnKRwwaUZD)
 
 ## Getting started with the API
