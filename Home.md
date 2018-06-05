@@ -1,5 +1,10 @@
 Welcome to the official API for the Omnideck 360 degree motorized treadmill. 
 
+## Game examples
+Here are two games with native support for the Omnideck:
+[Take and Hold](https://www.youtube.com/watch?v=snLVa7wukbg&index=1&list=PLMEz7LrfYFSPfKBHn1ZTNLmZnKRwwaUZD)
+[Blast Doors](https://www.youtube.com/watch?v=XIW2PaadEDk&index=2&list=PLMEz7LrfYFSPfKBHn1ZTNLmZnKRwwaUZD)
+
 ## Getting started with the API
 To get started with the API please read through the PDF which can be found in the root of the project. Also look at the two example Unity scenes and study the code. You will notice that the interface is separated from the actual character movement implementation. It is up to you to adapt the data coming from the interface to suit your collision detection system.
 
