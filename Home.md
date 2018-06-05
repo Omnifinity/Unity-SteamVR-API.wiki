@@ -13,5 +13,3 @@ This is to allow for the user to take her next step. While the users body is bei
 
 ## How does character movement work in the game?
 Our algorithms communicate data via our API to the game. The character movement is based on an analogue movement vector (Unit: [m/s]) that maps 1-to-1 with the physical movement of the user. The Omnideck is not a WASD emulator.
-
-Peter
