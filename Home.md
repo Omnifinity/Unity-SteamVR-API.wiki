@@ -5,10 +5,16 @@ To get started with the API please read through the PDF which can be found in th
 
 If you have any questions dont hesitate to shoot an email or file a support ticket.
 
-## How does the treadmill work?
-When the user is walking on the treadmill they are always being pushed back toward the center to allow for the next step. The treadmill responds dynamically to the user and adapts its speed accordingly. 
+## How does the Omnideck treadmill work?
+When the user is walking on the motorised treadmill they are always being pushed back toward the center. The treadmill responds dynamically to the user and adapts its speed accordingly.
+
+## Is this a huge WASD-emulator?
+No. The Omnideck 
 
 ## Why is the user being pushed back to the middle when they stop? It looks so weird...
-This is to allow 
+This is to allow for the user to take her next step. While the users body is being pushed back the in-game position of the character as experienced inside the headset is not pushed back at all. They are statically fixed at the same location.
+
+## How does character movement work in the game?
+Our algorithms send character movement data to the API telling 
 
 /Peter
