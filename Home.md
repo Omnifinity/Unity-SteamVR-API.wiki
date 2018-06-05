@@ -19,4 +19,4 @@ When the user is walking on the motorised treadmill they are always being pushed
 This is to allow for the user to take her next step. While the users body is being pushed back, the in-game position of the character - as experienced inside the headset - is not pushed back at all, it is static. 
 
 ## How does character movement work in the game?
-Our algorithms communicate data via our API to the game. The character movement is based on an analogue movement vector (Unit: [m/s]) that maps the physical movement of the user 1-to-1 with the games virtual movement. The Omnideck is not a WASD emulator.
+Our algorithms communicate data via our API to the game. The character movement is based on an analogue movement vector (Unit: [m/s]) that maps the physical movement of the user 1-to-1 with the virtual movement in the game. The Omnideck is not a WASD emulator.
